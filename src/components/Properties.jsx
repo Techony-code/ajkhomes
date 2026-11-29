@@ -3,19 +3,19 @@ const locations = [
     id: 1,
     name: "Agbidingbi Akinyele Moniya, Ibadan",
     estate: "White Home City",
-    properties: "24 Available Plots",
+    properties: "600 Available Plots",
   },
   {
     id: 2,
     name: "Ipeyin Ade, Sagamu",
     estate: "Green Home Garden",
-    properties: "18 Available Plots",
+    properties: "500 Available Plots",
   },
   {
     id: 3,
     name: "Ibefun, Ijebu Ode (Back of Baptist Primary School)",
     estate: "Royal Garden",
-    properties: "12 Available Plots",
+    properties: "300 Available Plots",
   },
 ];
 
